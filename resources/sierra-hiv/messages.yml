@@ -15,6 +15,10 @@ pattern-analysis-form-desc: |-
   service](/page/webservice/) has been created to allow users to access HIVdb
   programmatically.
 
+  <strong style="color:rgb(140,21,21);">New: this program is now available for
+  [analyzing SARS-CoV-2 mutations, FASTA, and FASTQ (NGS)
+  sequences.](https://covdb.stanford.edu/sierra/sars2/by-patterns/)</strong>
+
   Protease, RT, and integrase mutations can be entered using either the text
   box or auto-suggestion boxes. To use the text box, type each mutation
   separated by one or more spaces. The consensus wildtype and separating commas
@@ -32,7 +36,7 @@ pattern-analysis-input-placeholder: >-
   Enter/paste mutations
 
 sequence-analysis-form-title: >- # Warning: title doesn't support markdown
-  HIVDB Program: Sequence Analysis
+  HIVdb Program: Sequence Analysis
 
 sequence-analysis-report-title: >- # Warning: title doesn't support markdown
   HIV-1 Sequence Analysis Report
@@ -47,6 +51,10 @@ sequence-analysis-form-desc: |-
   updates is in the [Release Notes](/page/release-notes/). A [web
   service](/page/webservice/) has been created to allow users to access HIVdb
   programmatically.
+
+  <strong style="color:rgb(140,21,21);">New: this program is now available for
+  [analyzing SARS-CoV-2 mutations, FASTA, and FASTQ (NGS)
+  sequences.](https://covdb.stanford.edu/sierra/sars2/by-patterns/)</strong>
 
   Sequences can be entered as plain text if just one sequence is entered.
   Sequences must be entered using the FASTA format if multiple sequences are
@@ -63,7 +71,7 @@ sequence-analysis-form-desc: |-
   Notes](/page/release-notes/).
 
 seqreads-analysis-form-title: >- # Warning: title doesn't support markdown
-  HIVDB Program: Sequence Reads (NGS) Analysis
+  HIVdb Program: Sequence Reads (NGS) Analysis
 
 ngs2codfreq-form-title: >- # Warning: title doesn't support markdown
   HIV-1 NGS Pipeline
@@ -142,3 +150,18 @@ mutation-type-PR-Major: PI Major
 mutation-type-PR-Accessory: PI Major
 mutation-type-IN-Major: INSTI Major
 mutation-type-IN-Accessory: INSTI Major
+
+drug-display-options-title: >- # no markdown
+  Drug display options
+drug-display-options-desc: >-
+  By default, results will be shown for checked ARVs. Use checkboxes for
+  additional ARVs.
+drug-display-options-select-all: >- # no markdown
+  select all ARVs
+drug-display-options-reset: >- # no markdown
+  revert to default
+alg-options-title: >- # no markdown
+  Drug resistance algorithm options
+alg-options-desc: >-
+  Select the drug resistance algorithm you want to use for this analysis.
+
