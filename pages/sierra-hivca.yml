@@ -78,7 +78,10 @@ seqReadsMinCodonReadsOptions:
   - value: 20
     label: ≥20
 messages:
-  _resource: sierra-hiv/messages-CA.yml
+  .<<common:
+    _resource: sierra-hiv/messages.yml
+  .<<CAonly:
+    _resource: sierra-hiv/messages-CA.yml
 sequenceExamples:
   - url: downloads/fasta-examples/dataset-small.txt
     title: Protease/RT sequences (N=10)
