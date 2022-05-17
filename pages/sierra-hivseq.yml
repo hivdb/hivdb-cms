@@ -9,6 +9,7 @@ geneSynonyms:
   Integrase: IN
 displayDRInterpretation: false
 displayMutationPrevalence: true
+displayAlgComparison: false
 formEnableTabs:
   - patterns
   - sequences
