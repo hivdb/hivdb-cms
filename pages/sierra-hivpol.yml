@@ -55,8 +55,7 @@ seqReadsDefaultParams:
   strain: HIV1
   maxMixtureRate: 0.005 # ≤0.5%
   minPrevalence: 0.1  # ≥10%
-  minCodonReads: 5
-  minPositionReads: 1
+  minPositionReads: 5
 seqReadsMaxMixtureRate:
   - value: 0.0
     label: "(no mixture)"
@@ -89,15 +88,15 @@ seqReadsMinPrevalenceOptions:
     label: ≥20%
   - value: 0.50
     label: ≥50%
-seqReadsMinCodonReadsOptions:
+seqReadsMinPositionReadsOptions:
   - value: 1
-    label: (don't apply)
+    label: "(don't apply)"
   - value: 5
     label: ≥5
-  - value: 10
-    label: ≥10
-  - value: 20
-    label: ≥20
+  - value: 25
+    label: ≥25
+  - value: 50
+    label: ≥50
 messages:
   _resource: sierra-hiv/messages.yml
 sequenceExamples:
