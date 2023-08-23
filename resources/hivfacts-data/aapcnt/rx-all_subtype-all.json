@@ -7836,8 +7836,8 @@
     "percent": 0.00041698256254738437,
     "count": 11,
     "total": 26380,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "CA",
@@ -9026,8 +9026,8 @@
     "percent": 7.582938388625592e-05,
     "count": 2,
     "total": 26375,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "CA",
@@ -9046,8 +9046,8 @@
     "percent": 3.791469194312796e-05,
     "count": 1,
     "total": 26375,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "CA",
@@ -9336,8 +9336,18 @@
     "percent": 0.00030320257722190637,
     "count": 8,
     "total": 26385,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
+  },
+  {
+    "gene": "CA",
+    "position": 70,
+    "aa": "S",
+    "percent": 0.0,
+    "count": 0,
+    "total": 26385,
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "CA",
@@ -9396,8 +9406,8 @@
     "percent": 3.7900322152738296e-05,
     "count": 1,
     "total": 26385,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "CA",
@@ -13266,8 +13276,8 @@
     "percent": 0.0003790894271958755,
     "count": 10,
     "total": 26379,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "CA",
@@ -13286,8 +13296,8 @@
     "percent": 0.0003032715417567004,
     "count": 8,
     "total": 26379,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "CA",
@@ -13456,7 +13466,7 @@
     "percent": 0.0032272761789050044,
     "count": 85,
     "total": 26338,
-    "reason": "PCNT",
+    "reason": "DRM",
     "isUnusual": false
   },
   {
