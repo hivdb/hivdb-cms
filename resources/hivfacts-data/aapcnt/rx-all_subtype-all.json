@@ -69976,8 +69976,8 @@
     "percent": 3.98416956625674e-05,
     "count": 9,
     "total": 225894,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "RT",
@@ -200176,8 +200176,8 @@
     "percent": 2.9869470414289555e-05,
     "count": 1,
     "total": 33479,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "IN",
@@ -211286,8 +211286,8 @@
     "percent": 3.0180479266010744e-05,
     "count": 1,
     "total": 33134,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "IN",
@@ -216786,8 +216786,8 @@
     "percent": 2.963577630916042e-05,
     "count": 1,
     "total": 33743,
-    "reason": "PCNT",
-    "isUnusual": true
+    "reason": "DRM",
+    "isUnusual": false
   },
   {
     "gene": "IN",
