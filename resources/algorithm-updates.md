@@ -171,7 +171,7 @@ We upgraded the ASI file to ASI format 2.2, which requires ASI Interpreter >1.5.
 
 The 8.9-1 drug resistance ASI file is downloadable at [here][asi89p1].
 
-[^GenoPheno]: Genotype-Phenotype Datasets. [Stanford HIVDB](https://hivdb.stanford.edu/pages/genopheno.dataset.html) (2019).
+[^GenoPheno]: Genotype-Phenotype Datasets. [Stanford HIVDB](https://hivdb.stanford.edu/HIVDB3/genopheno-dataset/) (2019).
 [^Rhee2019]: Rhee SY, Grant PM, Tzou PL, Barrow G, Harrigan PR, Ioannidis JPA, Shafer RW. A systematic review of the genetic mechanisms of dolutegravir resistance. [J Antimicrob Cng hemother](https://hivdb.stanford.edu/pages/pdf/Rhee.2019.JAC.pdf) (2019).
 
 ## Version 8.8 update 2019-02-13
