@@ -21,21 +21,21 @@ otherResources:
 queryPages:
   items:
   - description: >-
-      [ARV selection data](/pages/genotype-rx.html) comprising 268,301 protease, 282,676
+      [ARV selection data](/HIVDB3/genotype-rx.html) comprising 268,301 protease, 282,676
       RT, 48,110 integrase and 26,225 capsid HIV-1 virus sequences from 310,826 persons;
       1,150 protease, 1,055 RT and 393 integrase HIV-2 virus sequences from 1,311
-      persons. [In vitro selection data](/pages/genotype-rx.html) includes 1,111 HIV-1
+      persons. [In vitro selection data](/HIVDB3/in-vitro-mutations/) includes 1,111 HIV-1
       in vitro selection data of PR, RT and IN.
     icon: treatment
     title: Genotype-treatment
-    to: /pages/genotype-rx.html
+    to: /HIVDB3/genotype-rx.html
   - description: >-
-      [Drug susceptibility data](/pages/genotype-phenotype.html) comprising 30,478 PI,
+      [Drug susceptibility data](/HIVDB3/genotype-phenotype.html) comprising 30,478 PI,
       24,664 NRTI, 15,157 NNRTI and 4,760 INI susceptibility results from HIV-1 virus
       isolates
     icon: phenotype
     title: Genotype-phenotype
-    to: /pages/genotype-phenotype.html
+    to: /HIVDB3/genotype-phenotype.html
   - description: |-
       [Clinical outcome data](/pages/genotype-clinical.html) comprising
       genotype, treatments, plasma HIV-1 RNA levels and CD4 counts from 15
@@ -99,7 +99,7 @@ slideItems:
   caption: HIV in vitro selection
   date: Feb 25, 2026
   description: HIV in vitro selected PR, RT, IN and CA mutations
-  to: /pages/genotype-rx.html
+  to: /HIVDB3/in-vitro-mutations/
   type: text
 - caption: ''
   date: Aug 18, 2022
