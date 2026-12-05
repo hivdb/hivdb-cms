@@ -62,7 +62,7 @@ mutationSuggestions:
 mutationPrefills: null
 seqReadsDefaultParams:
   strain: HIV1
-  maxMixtureRate: 0.02 # ≤2%
+  maxMixtureRate: 0.05 # ≤5%: Bob asked to change this to 5% -- Philip, 12/4/26
   minPrevalence: 0.1  # ≥10%
   minPositionReads: 50
 seqReadsMaxMixtureRate:
