@@ -37,12 +37,12 @@ queryPages:
     title: Genotype-phenotype
     to: /HIVDB3/genotype-phenotype.html
   - description: |-
-      [Clinical outcome data](/pages/genotype-clinical.html) comprising
+      [Clinical outcome data](/HIVDB3/genotype-clinical/) comprising
       genotype, treatments, plasma HIV-1 RNA levels and CD4 counts from 15
       clinical trials and >1500 Treatment-Change Episodes
     icon: clinical
     title: Genotype-clinical
-    to: /pages/genotype-clinical.html
+    to: /HIVDB3/genotype-clinical/
   # - description: 2,244 references of genotype-treatment and/or genotype-phenotype
   #     data [according to author-yr](/cgi-bin/Reference.cgi) or [according to year
   #     of addition](/pages/new_submissions.html) to HIVDB.
