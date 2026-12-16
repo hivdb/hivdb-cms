@@ -131,7 +131,7 @@ slideItems:
   caption: "Reference Library:  \nDolutegravir  \nResistance"
   date: June 24, 2020
   description: A body of literatures reviewed, annotated and searchable
-  to: /pages/refLib/DTG.html
+  to: /HIVDB3/reference-library/dtg/
   type: text
 - caption: HIVdb-NGS (Beta)
   date: Oct 24, 2019
@@ -143,7 +143,7 @@ slideItems:
   caption: "Reference Library:  \nHIV-2  \nResistance"
   date: Sep 6, 2019
   description: A body of literatures reviewed, annotated and searchable
-  to: /pages/refLib/HIV2.html
+  to: /HIVDB3/reference-library/hiv2/
   type: text
 - bgColor: '#dccb92'
   caption: "Integrase DRMs  \nfor Transmitted  \nResistance\nSurveillance"
