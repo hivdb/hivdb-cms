@@ -1,6 +1,19 @@
 This page lists the change logs of current and previous versions of Sierra program since December 2017. For algorithm change logs (scoring tables and comments) please access
 [Algorithm Updates](/page/algorithm-updates/) page.
 
+## Version 3.5.8 update 2026-12-28
+
+- **Bugfix**: In sequence reads reports, a position with only a deletion or an
+  insertion is displayed as `K70del` or `T69ins` again, instead of `K70/del` or
+  `T69/ins`. Mixtures such as `K70A/del` are unchanged.
+- **Sequence reads**: Reads at positions outside of a gene are now ignored. They
+  no longer count toward the mixture rate and the cutoffs.
+- **Web service**: Added limits on the size of GraphQL queries. Error responses
+  no longer include technical details; unexpected errors now have an error ID
+  that can be used to report a problem. See the [release notes on
+  GitHub](https://github.com/hivdb/sierra/releases/tag/v3.5.8) if you use the
+  [web service](/page/webservice/) in your own program.
+
 ## Version 3.5.7 update 2026-09-27
 
 - **Subtyping**: Added a validation warning for sequences whose closest subtype
