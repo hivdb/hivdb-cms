@@ -1,6 +1,19 @@
 This page lists the change logs of current and previous versions of Sierra program since December 2017. For algorithm change logs (scoring tables and comments) please access
 [Algorithm Updates](/page/algorithm-updates/) page.
 
+## Version 3.5.9 update 2026-12-30
+
+- **Alignment**: Updated the alignment programs, post-align (0.2.1) and minimap2
+  (2.30). Results are the same for almost all sequences.
+- **HIV-2 subtyping**: Positions without data in a reference sequence no longer
+  count as differences. The reported distance of some HIV-2 sequences changes
+  slightly.
+- **Web service**: A GraphQL request can now select at most 5 analysis fields and
+  submit at most 120 sequences in total, and input types are checked more
+  strictly. See the [release notes on
+  GitHub](https://github.com/hivdb/sierra/releases/tag/v3.5.9) if you use the
+  [web service](/page/webservice/) in your own program.
+
 ## Version 3.5.8 update 2026-12-28
 
 - **Bugfix**: In sequence reads reports, a position with only a deletion or an
